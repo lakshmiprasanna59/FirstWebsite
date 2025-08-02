@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+  color: white;
+}
+.menu {
+    display: flex;
+    z-index: 10;
+}
+nav {
+    display: flex;
+    justify-content: space-evenly;
+    position: fixed;
+    left: 850px;
+}
+.header {
+    margin-top: 200px;
+}
+.tag-line {
+  height: 1.5px;
+  background-color: silver;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+.tag {
+  display: flex;
+}
+
+.scroll-wrapper {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  height: 300px;
+}
+
+.scroll-track {
+  display: flex;
+  animation: scroll 30s linear infinite;
+}
+
+.scroll-track img {
+  /*height: 280px;*/
+  height: 300px;
+  width: auto;
+  margin: 0 10px;
+  box-shadow: 0 4px 8px rgba(251, 250, 250, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.scroll-track img:hover {
+  transform: scale(1.1);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.service-body {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+}
+ .c1, .c2, .c3 {
+  background-image: linear-gradient(144deg, rgba(255, 111, 76, 0.14), rgba(68, 84, 254, 0.14));
+  filter: brightness(75%);
+  padding: 40px;
+}
+.c1:hover, .c2:hover, .c3:hover {
+  filter: brightness(100%);
+}
+.skills {
+  font-size: 12px;
+}
+p {
+  text-align: justify;
+}
+.project_left {
+  align-content: center;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+}
+footer p {
+  font-size: 13px;
+}
